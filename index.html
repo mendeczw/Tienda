@@ -1,0 +1,1272 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Novedades Angi – Zapatería | San José, Costa Rica</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      *,
+      *::before,
+      *::after {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      :root {
+        --coral: #c8402b;
+        --coral-light: #f2e8e5;
+        --coral-mid: #e8a090;
+        --gold: #bfa16a;
+        --dark: #1a1a18;
+        --mid: #4a4744;
+        --light: #f7f4f0;
+        --white: #ffffff;
+        --border: rgba(0, 0, 0, 0.1);
+        --radius: 10px;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        font-family: "Inter", sans-serif;
+        color: var(--dark);
+        background: var(--white);
+        font-size: 16px;
+        line-height: 1.7;
+      }
+
+      /* ── NAV ── */
+      nav {
+        position: sticky;
+        top: 0;
+        z-index: 100;
+        background: var(--white);
+        border-bottom: 0.5px solid var(--border);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0 2.5rem;
+        height: 64px;
+      }
+
+      .logo {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        text-decoration: none;
+      }
+
+      .logo-icon {
+        width: 36px;
+        height: 36px;
+        background: var(--coral);
+        border-radius: 8px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .logo-icon svg {
+        width: 20px;
+        height: 20px;
+        fill: #fff;
+      }
+
+      .logo-text {
+        display: flex;
+        flex-direction: column;
+        line-height: 1.1;
+      }
+
+      .logo-name {
+        font-family: "Playfair Display", serif;
+        font-size: 17px;
+        font-weight: 700;
+        color: var(--dark);
+        letter-spacing: 0.01em;
+      }
+
+      .logo-sub {
+        font-size: 11px;
+        color: var(--coral);
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+      }
+
+      .nav-links {
+        display: flex;
+        gap: 2.5rem;
+        list-style: none;
+      }
+
+      .nav-links a {
+        text-decoration: none;
+        font-size: 14px;
+        color: var(--mid);
+        font-weight: 400;
+        transition: color 0.2s;
+      }
+
+      .nav-links a:hover {
+        color: var(--coral);
+      }
+
+      .nav-cta {
+        background: var(--coral);
+        color: #fff;
+        border: none;
+        padding: 9px 22px;
+        border-radius: var(--radius);
+        font-size: 14px;
+        font-family: "Inter", sans-serif;
+        font-weight: 500;
+        cursor: pointer;
+        transition: background 0.2s;
+        text-decoration: none;
+      }
+
+      .nav-cta:hover {
+        background: #a83020;
+      }
+
+      .hamburger {
+        display: none;
+        cursor: pointer;
+        background: none;
+        border: none;
+      }
+      .hamburger span {
+        display: block;
+        width: 22px;
+        height: 2px;
+        background: var(--dark);
+        margin: 5px 0;
+        border-radius: 2px;
+        transition: all 0.3s;
+      }
+
+      /* ── HERO ── */
+      .hero {
+        background: var(--light);
+        padding: 5rem 2.5rem 4rem;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 3rem;
+        align-items: center;
+        max-width: 1100px;
+        margin: 0 auto;
+      }
+
+      .hero-eyebrow {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        font-size: 12px;
+        color: var(--coral);
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        font-weight: 500;
+        margin-bottom: 1.2rem;
+      }
+
+      .hero-eyebrow::before {
+        content: "";
+        display: block;
+        width: 24px;
+        height: 2px;
+        background: var(--coral);
+      }
+
+      .hero h1 {
+        font-family: "Playfair Display", serif;
+        font-size: 48px;
+        font-weight: 700;
+        line-height: 1.15;
+        color: var(--dark);
+        margin-bottom: 1.25rem;
+      }
+
+      .hero h1 em {
+        font-style: italic;
+        color: var(--coral);
+      }
+
+      .hero-desc {
+        font-size: 16px;
+        color: var(--mid);
+        margin-bottom: 2rem;
+        max-width: 420px;
+      }
+
+      .hero-btns {
+        display: flex;
+        gap: 12px;
+        flex-wrap: wrap;
+      }
+
+      .btn-primary {
+        background: var(--coral);
+        color: #fff;
+        border: none;
+        padding: 13px 28px;
+        border-radius: var(--radius);
+        font-size: 15px;
+        font-family: "Inter", sans-serif;
+        font-weight: 500;
+        cursor: pointer;
+        transition: background 0.2s;
+        text-decoration: none;
+        display: inline-block;
+      }
+
+      .btn-primary:hover {
+        background: #a83020;
+      }
+
+      .btn-outline {
+        background: transparent;
+        color: var(--coral);
+        border: 1.5px solid var(--coral);
+        padding: 12px 26px;
+        border-radius: var(--radius);
+        font-size: 15px;
+        font-family: "Inter", sans-serif;
+        font-weight: 500;
+        cursor: pointer;
+        transition: all 0.2s;
+        text-decoration: none;
+        display: inline-block;
+      }
+
+      .btn-outline:hover {
+        background: var(--coral-light);
+      }
+
+      .hero-visual {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+      }
+
+      .hero-card {
+        background: var(--white);
+        border-radius: 14px;
+        border: 0.5px solid var(--border);
+        padding: 1.25rem;
+        text-align: center;
+      }
+
+      .hero-card:first-child {
+        grid-column: span 2;
+      }
+
+      .hero-card .emoji {
+        font-size: 52px;
+        margin-bottom: 8px;
+        display: block;
+      }
+      .hero-card .card-label {
+        font-size: 13px;
+        color: var(--mid);
+      }
+      .hero-card .card-price {
+        font-size: 16px;
+        font-weight: 500;
+        color: var(--coral);
+      }
+
+      .hero-badge {
+        position: relative;
+      }
+
+      .badge-new {
+        position: absolute;
+        top: -8px;
+        right: -8px;
+        background: var(--coral);
+        color: #fff;
+        font-size: 10px;
+        font-weight: 500;
+        padding: 3px 8px;
+        border-radius: 99px;
+        letter-spacing: 0.05em;
+        text-transform: uppercase;
+      }
+
+      /* ── STATS ── */
+      .stats-bar {
+        background: var(--dark);
+        padding: 1.75rem 2.5rem;
+        display: flex;
+        justify-content: center;
+        gap: 4rem;
+        flex-wrap: wrap;
+      }
+
+      .stat {
+        text-align: center;
+      }
+      .stat-num {
+        font-family: "Playfair Display", serif;
+        font-size: 28px;
+        font-weight: 700;
+        color: var(--white);
+      }
+
+      .stat-num span {
+        color: var(--coral-mid);
+      }
+
+      .stat-label {
+        font-size: 13px;
+        color: rgba(255, 255, 255, 0.55);
+        margin-top: 2px;
+      }
+
+      /* ── SECTIONS ── */
+      .section {
+        padding: 4.5rem 2.5rem;
+        max-width: 1100px;
+        margin: 0 auto;
+      }
+
+      .section-full {
+        padding: 4.5rem 2.5rem;
+        background: var(--light);
+      }
+
+      .section-full-inner {
+        max-width: 1100px;
+        margin: 0 auto;
+      }
+
+      .section-head {
+        margin-bottom: 3rem;
+      }
+
+      .section-eyebrow {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        font-size: 11px;
+        color: var(--coral);
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        font-weight: 500;
+        margin-bottom: 0.75rem;
+      }
+
+      .section-eyebrow::before {
+        content: "";
+        display: block;
+        width: 18px;
+        height: 1.5px;
+        background: var(--coral);
+      }
+
+      .section-title {
+        font-family: "Playfair Display", serif;
+        font-size: 34px;
+        font-weight: 700;
+        color: var(--dark);
+        margin-bottom: 0.5rem;
+      }
+
+      .section-sub {
+        font-size: 15px;
+        color: var(--mid);
+      }
+
+      /* ── PRODUCTOS ── */
+      .products-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+        gap: 18px;
+      }
+
+      .product-card {
+        background: var(--white);
+        border: 0.5px solid var(--border);
+        border-radius: 14px;
+        overflow: hidden;
+        transition:
+          transform 0.2s,
+          box-shadow 0.2s;
+        cursor: pointer;
+      }
+
+      .product-card:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 12px 32px rgba(0, 0, 0, 0.08);
+      }
+
+      .product-img {
+        height: 150px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 64px;
+      }
+
+      .product-body {
+        padding: 14px;
+      }
+
+      .product-tag {
+        font-size: 10px;
+        font-weight: 500;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        color: #993c1d;
+        background: var(--coral-light);
+        padding: 3px 10px;
+        border-radius: 99px;
+        display: inline-block;
+        margin-bottom: 8px;
+      }
+
+      .product-name {
+        font-size: 15px;
+        font-weight: 500;
+        color: var(--dark);
+        margin-bottom: 6px;
+      }
+
+      .product-desc {
+        font-size: 12px;
+        color: var(--mid);
+        margin-bottom: 10px;
+        line-height: 1.5;
+      }
+
+      .product-footer {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+
+      .product-price {
+        font-size: 16px;
+        font-weight: 500;
+        color: var(--coral);
+      }
+
+      .product-old {
+        font-size: 12px;
+        color: var(--mid);
+        text-decoration: line-through;
+      }
+
+      .product-btn {
+        background: var(--coral);
+        color: #fff;
+        border: none;
+        width: 30px;
+        height: 30px;
+        border-radius: 8px;
+        font-size: 18px;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: background 0.2s;
+      }
+
+      .product-btn:hover {
+        background: #a83020;
+      }
+
+      /* ── FEATURES ── */
+      .features-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+        gap: 18px;
+      }
+
+      .feature-card {
+        background: var(--white);
+        border: 0.5px solid var(--border);
+        border-radius: 14px;
+        padding: 1.5rem;
+      }
+
+      .feature-icon {
+        width: 44px;
+        height: 44px;
+        background: var(--coral-light);
+        border-radius: 10px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 22px;
+        margin-bottom: 14px;
+      }
+
+      .feature-title {
+        font-size: 15px;
+        font-weight: 500;
+        color: var(--dark);
+        margin-bottom: 6px;
+      }
+
+      .feature-desc {
+        font-size: 13px;
+        color: var(--mid);
+        line-height: 1.6;
+      }
+
+      /* ── CONTACTO ── */
+      .contact-wrap {
+        display: grid;
+        grid-template-columns: 1fr 1.2fr;
+        gap: 3rem;
+        align-items: start;
+      }
+
+      .contact-info-block {
+      }
+
+      .contact-row {
+        display: flex;
+        align-items: flex-start;
+        gap: 14px;
+        margin-bottom: 20px;
+      }
+
+      .contact-ico {
+        width: 42px;
+        height: 42px;
+        background: var(--coral-light);
+        border-radius: 10px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 20px;
+        flex-shrink: 0;
+      }
+
+      .contact-label {
+        font-size: 11px;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        color: var(--mid);
+        margin-bottom: 3px;
+      }
+
+      .contact-value {
+        font-size: 15px;
+        color: var(--dark);
+        font-weight: 400;
+      }
+
+      .contact-value a {
+        color: var(--coral);
+        text-decoration: none;
+      }
+
+      .schedule-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 8px;
+        margin-top: 12px;
+      }
+
+      .schedule-item {
+        background: var(--light);
+        border-radius: 8px;
+        padding: 8px 12px;
+        font-size: 13px;
+      }
+
+      .schedule-day {
+        color: var(--mid);
+        margin-bottom: 2px;
+      }
+      .schedule-time {
+        font-weight: 500;
+        color: var(--dark);
+      }
+
+      /* form */
+      .form-card {
+        background: var(--white);
+        border: 0.5px solid var(--border);
+        border-radius: 14px;
+        padding: 2rem;
+      }
+
+      .form-title {
+        font-family: "Playfair Display", serif;
+        font-size: 22px;
+        font-weight: 700;
+        color: var(--dark);
+        margin-bottom: 1.5rem;
+      }
+
+      .form-group {
+        margin-bottom: 16px;
+      }
+
+      .form-group label {
+        font-size: 12px;
+        font-weight: 500;
+        color: var(--mid);
+        display: block;
+        margin-bottom: 6px;
+        text-transform: uppercase;
+        letter-spacing: 0.06em;
+      }
+
+      .form-group input,
+      .form-group textarea,
+      .form-group select {
+        width: 100%;
+        padding: 10px 14px;
+        border: 0.5px solid rgba(0, 0, 0, 0.15);
+        border-radius: var(--radius);
+        background: var(--light);
+        color: var(--dark);
+        font-size: 14px;
+        font-family: "Inter", sans-serif;
+        transition: border-color 0.2s;
+        outline: none;
+      }
+
+      .form-group input:focus,
+      .form-group textarea:focus {
+        border-color: var(--coral);
+        background: var(--white);
+      }
+
+      .form-group textarea {
+        height: 100px;
+        resize: none;
+      }
+
+      .form-row {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+      }
+
+      .form-submit {
+        width: 100%;
+        background: var(--coral);
+        color: #fff;
+        border: none;
+        padding: 13px;
+        border-radius: var(--radius);
+        font-size: 15px;
+        font-family: "Inter", sans-serif;
+        font-weight: 500;
+        cursor: pointer;
+        transition: background 0.2s;
+        margin-top: 4px;
+      }
+
+      .form-submit:hover {
+        background: #a83020;
+      }
+
+      /* whatsapp floating */
+      .wa-float {
+        position: fixed;
+        bottom: 28px;
+        right: 28px;
+        z-index: 999;
+        background: #25d366;
+        color: #fff;
+        width: 56px;
+        height: 56px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-decoration: none;
+        box-shadow: 0 4px 16px rgba(37, 211, 102, 0.4);
+        font-size: 28px;
+        transition: transform 0.2s;
+      }
+
+      .wa-float:hover {
+        transform: scale(1.08);
+      }
+
+      /* ── FOOTER ── */
+      footer {
+        background: var(--dark);
+        padding: 3rem 2.5rem 2rem;
+      }
+
+      .footer-inner {
+        max-width: 1100px;
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: 1.5fr 1fr 1fr;
+        gap: 3rem;
+        padding-bottom: 2rem;
+        border-bottom: 0.5px solid rgba(255, 255, 255, 0.12);
+      }
+
+      .footer-brand .logo-name {
+        color: var(--white);
+      }
+      .footer-brand .logo-sub {
+        color: var(--coral-mid);
+      }
+      .footer-brand p {
+        font-size: 13px;
+        color: rgba(255, 255, 255, 0.5);
+        margin-top: 12px;
+        line-height: 1.7;
+      }
+
+      .footer-col h4 {
+        font-size: 12px;
+        font-weight: 500;
+        text-transform: uppercase;
+        letter-spacing: 0.1em;
+        color: rgba(255, 255, 255, 0.4);
+        margin-bottom: 14px;
+      }
+
+      .footer-col ul {
+        list-style: none;
+      }
+      .footer-col ul li {
+        margin-bottom: 10px;
+      }
+      .footer-col ul a {
+        font-size: 14px;
+        color: rgba(255, 255, 255, 0.65);
+        text-decoration: none;
+        transition: color 0.2s;
+      }
+
+      .footer-col ul a:hover {
+        color: var(--white);
+      }
+
+      .footer-bottom {
+        max-width: 1100px;
+        margin: 1.5rem auto 0;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 8px;
+      }
+
+      .footer-copy {
+        font-size: 13px;
+        color: rgba(255, 255, 255, 0.35);
+      }
+      .footer-copy span {
+        color: var(--coral-mid);
+      }
+
+      /* ── MOBILE ── */
+      @media (max-width: 768px) {
+        .hero {
+          grid-template-columns: 1fr;
+          padding: 3rem 1.5rem;
+        }
+        .hero h1 {
+          font-size: 34px;
+        }
+        .hero-visual {
+          grid-template-columns: 1fr 1fr;
+        }
+        .hero-card:first-child {
+          grid-column: span 2;
+        }
+        nav {
+          padding: 0 1.5rem;
+        }
+        .nav-links {
+          display: none;
+        }
+        .hamburger {
+          display: block;
+        }
+        .stats-bar {
+          gap: 2rem;
+          padding: 1.5rem;
+        }
+        .section {
+          padding: 3rem 1.5rem;
+        }
+        .section-full {
+          padding: 3rem 1.5rem;
+        }
+        .contact-wrap {
+          grid-template-columns: 1fr;
+        }
+        .footer-inner {
+          grid-template-columns: 1fr;
+          gap: 2rem;
+        }
+        .footer-bottom {
+          justify-content: center;
+          text-align: center;
+        }
+        .form-row {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- NAV -->
+    <nav>
+      <a href="#inicio" class="logo">
+        <div class="logo-icon">
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path
+              d="M2 18c0-1.1.9-2 2-2h3l2-4h6l1 2h2a3 3 0 0 1 3 3v1H2v-1zm0 0"
+            />
+          </svg>
+        </div>
+        <div class="logo-text">
+          <span class="logo-name">Novedades Angi</span>
+          <span class="logo-sub">Zapatería</span>
+        </div>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#productos">Productos</a></li>
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+      <a href="https://wa.me/50685369305" class="nav-cta" target="_blank"
+        >WhatsApp</a
+      >
+      <button class="hamburger" aria-label="Menú">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+
+    <!-- HERO -->
+    <section id="inicio" style="background: var(--light)">
+      <div class="hero">
+        <div>
+          <div class="hero-eyebrow">Colección 2025</div>
+          <h1>Tu estilo, <em>a cada paso</em></h1>
+          <p class="hero-desc">
+            En Novedades Angi encontrás el calzado perfecto para toda la
+            familia. Moda, comodidad y calidad en un solo lugar, aquí en San
+            José.
+          </p>
+          <div class="hero-btns">
+            <a href="#productos" class="btn-primary">Ver productos</a>
+            <a href="#contacto" class="btn-outline">Contáctanos</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-card hero-badge" style="background: #fff5f2">
+            <span class="badge-new">Nuevo</span>
+            <span class="emoji">👟</span>
+            <div class="card-label">Deportivos</div>
+            <div class="card-price">Desde ₡25,000</div>
+          </div>
+          <div class="hero-card" style="background: #fff9f5">
+            <span class="emoji">👠</span>
+            <div class="card-label">Tacones</div>
+            <div class="card-price">Desde ₡30,000</div>
+          </div>
+          <div class="hero-card" style="background: #f5fff5">
+            <span class="emoji">🥾</span>
+            <div class="card-label">Botas</div>
+            <div class="card-price">Desde ₡35,000</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STATS -->
+    <div class="stats-bar">
+      <div class="stat">
+        <div class="stat-num">10<span>+</span></div>
+        <div class="stat-label">Años de experiencia</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">500<span>+</span></div>
+        <div class="stat-label">Modelos disponibles</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">100<span>%</span></div>
+        <div class="stat-label">Clientes satisfechos</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">CR<span>✓</span></div>
+        <div class="stat-label">Envío todo el país</div>
+      </div>
+    </div>
+
+    <!-- PRODUCTOS -->
+    <section id="productos" class="section">
+      <div class="section-head">
+        <div class="section-eyebrow">Catálogo</div>
+        <div class="section-title">Nuestros productos</div>
+        <p class="section-sub">
+          Calzado para toda la familia — desde los más pequeños hasta los más
+          elegantes
+        </p>
+      </div>
+      <div class="products-grid">
+        <div class="product-card">
+          <div class="product-img" style="background: #fff5f2">👟</div>
+          <div class="product-body">
+            <span class="product-tag">Más vendido</span>
+            <div class="product-name">Deportivo Running</div>
+            <div class="product-desc">
+              Cómodo, ligero y resistente. Perfecto para el día a día.
+            </div>
+            <div class="product-footer">
+              <div>
+                <div class="product-price">₡29,900</div>
+                <div class="product-old">₡35,000</div>
+              </div>
+              <button class="product-btn" title="Consultar">+</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-img" style="background: #fff2fb">👠</div>
+          <div class="product-body">
+            <span class="product-tag">Nuevo</span>
+            <div class="product-name">Tacón Elegance</div>
+            <div class="product-desc">
+              Elegancia y confort en cada paso. Ideal para toda ocasión.
+            </div>
+            <div class="product-footer">
+              <div><div class="product-price">₡39,500</div></div>
+              <button class="product-btn" title="Consultar">+</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-img" style="background: #f5fff0">🥾</div>
+          <div class="product-body">
+            <span class="product-tag">Oferta</span>
+            <div class="product-name">Bota Trail Pro</div>
+            <div class="product-desc">
+              Durabilidad para el campo o la ciudad. Con suela reforzada.
+            </div>
+            <div class="product-footer">
+              <div>
+                <div class="product-price">₡45,000</div>
+                <div class="product-old">₡52,000</div>
+              </div>
+              <button class="product-btn" title="Consultar">+</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-img" style="background: #fffbf0">🩴</div>
+          <div class="product-body">
+            <span class="product-tag">Temporada</span>
+            <div class="product-name">Sandalia Brisa</div>
+            <div class="product-desc">
+              Fresca y cómoda para el calor. Disponible en varios colores.
+            </div>
+            <div class="product-footer">
+              <div><div class="product-price">₡18,500</div></div>
+              <button class="product-btn" title="Consultar">+</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-img" style="background: #f2f5ff">👞</div>
+          <div class="product-body">
+            <span class="product-tag">Caballero</span>
+            <div class="product-name">Mocasín Formal</div>
+            <div class="product-desc">
+              Diseño clásico y elegante para oficina o eventos especiales.
+            </div>
+            <div class="product-footer">
+              <div><div class="product-price">₡34,000</div></div>
+              <button class="product-btn" title="Consultar">+</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-img" style="background: #fff0f5">👒</div>
+          <div class="product-body">
+            <span class="product-tag">Infantil</span>
+            <div class="product-name">Zapato Escolar Kids</div>
+            <div class="product-desc">
+              Resistente y cómodo para los más pequeños del hogar.
+            </div>
+            <div class="product-footer">
+              <div><div class="product-price">₡22,000</div></div>
+              <button class="product-btn" title="Consultar">+</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- NOSOTROS / FEATURES -->
+    <div id="nosotros" class="section-full">
+      <div class="section-full-inner">
+        <div class="section-head">
+          <div class="section-eyebrow">Nosotros</div>
+          <div class="section-title">¿Por qué Novedades Angi?</div>
+          <p class="section-sub">
+            Más de una década calzando familias costarricenses con calidad y
+            atención personalizada
+          </p>
+        </div>
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="feature-icon">⭐</div>
+            <div class="feature-title">Calidad garantizada</div>
+            <div class="feature-desc">
+              Seleccionamos cada par por su calidad, durabilidad y acabado. No
+              vendemos lo que no usaríamos nosotros mismos.
+            </div>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">🚚</div>
+            <div class="feature-title">Envío a todo el país</div>
+            <div class="feature-desc">
+              Mandamos tu pedido a cualquier provincia de Costa Rica, rápido y
+              seguro.
+            </div>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">🔄</div>
+            <div class="feature-title">Cambios sin complicaciones</div>
+            <div class="feature-desc">
+              Si la talla no es la correcta, el cambio es fácil. Tu satisfacción
+              es lo primero.
+            </div>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">💬</div>
+            <div class="feature-title">Asesoría personalizada</div>
+            <div class="feature-desc">
+              Te ayudamos a encontrar el calzado ideal según tu estilo,
+              necesidad y presupuesto.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="section">
+      <div class="section-head">
+        <div class="section-eyebrow">Contacto</div>
+        <div class="section-title">Hablemos</div>
+        <p class="section-sub">
+          Estamos disponibles para atenderte de lunes a sábado
+        </p>
+      </div>
+      <div class="contact-wrap">
+        <div class="contact-info-block">
+          <div class="contact-row">
+            <div class="contact-ico">📍</div>
+            <div>
+              <div class="contact-label">Ubicación</div>
+              <div class="contact-value">San José, Costa Rica</div>
+            </div>
+          </div>
+          <div class="contact-row">
+            <div class="contact-ico">📱</div>
+            <div>
+              <div class="contact-label">Teléfono / WhatsApp</div>
+              <div class="contact-value">
+                <a href="https://wa.me/50685369305" target="_blank"
+                  >8536-9305</a
+                >
+              </div>
+            </div>
+          </div>
+          <div class="contact-row">
+            <div class="contact-ico">🕐</div>
+            <div>
+              <div class="contact-label">Horario de atención</div>
+              <div class="schedule-grid">
+                <div class="schedule-item">
+                  <div class="schedule-day">Lunes – Viernes</div>
+                  <div class="schedule-time">9:00 am – 7:00 pm</div>
+                </div>
+                <div class="schedule-item">
+                  <div class="schedule-day">Sábado</div>
+                  <div class="schedule-time">9:00 am – 5:00 pm</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="contact-row">
+            <div class="contact-ico">🛍️</div>
+            <div>
+              <div class="contact-label">También nos encontrás en</div>
+              <div class="contact-value">Facebook · Instagram</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-card">
+          <div class="form-title">Envianos un mensaje</div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Nombre</label>
+              <input type="text" placeholder="Tu nombre" />
+            </div>
+            <div class="form-group">
+              <label>WhatsApp o correo</label>
+              <input type="text" placeholder="Para responderte" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label>¿Qué buscás?</label>
+            <select>
+              <option value="">Seleccioná una opción</option>
+              <option>Zapatos deportivos</option>
+              <option>Tacones y sandalias</option>
+              <option>Botas</option>
+              <option>Calzado infantil</option>
+              <option>Calzado caballero</option>
+              <option>Otro</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Mensaje</label>
+            <textarea
+              placeholder="Contanos lo que necesitás, talla, color, modelo..."
+            ></textarea>
+          </div>
+          <button
+            class="form-submit"
+            onclick="window.open('https://wa.me/50685369305', '_blank')"
+          >
+            Enviar por WhatsApp →
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <div class="logo">
+            <div class="logo-icon">
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path
+                  d="M2 18c0-1.1.9-2 2-2h3l2-4h6l1 2h2a3 3 0 0 1 3 3v1H2v-1zm0 0"
+                />
+              </svg>
+            </div>
+            <div class="logo-text">
+              <span class="logo-name">Novedades Angi</span>
+              <span class="logo-sub">Zapatería</span>
+            </div>
+          </div>
+          <p>
+            Calzado de calidad para toda la familia en San José, Costa Rica. Más
+            de 10 años en el mercado siendo tu mejor opción.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4>Navegación</h4>
+          <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#productos">Productos</a></li>
+            <li><a href="#nosotros">Nosotros</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contacto</h4>
+          <ul>
+            <li>
+              <a href="https://wa.me/50685369305" target="_blank"
+                >📱 8536-9305</a
+              >
+            </li>
+            <li><a href="#contacto">📍 San José, CR</a></li>
+            <li><a href="#nosotros">⭐ Calidad garantizada</a></li>
+            <li><a href="#nosotros">🚚 Envío todo el país</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="footer-copy">
+          © 2025 <span>Novedades Angi</span> · Todos los derechos reservados
+        </div>
+        <div class="footer-copy">
+          Desarrollado por <span>William Méndez C.</span> · San José, Costa Rica
+        </div>
+      </div>
+    </footer>
+
+    <!-- WhatsApp flotante -->
+    <a
+      href="https://wa.me/50685369305"
+      class="wa-float"
+      target="_blank"
+      title="Escribinos por WhatsApp"
+    >
+      <svg
+        width="30"
+        height="30"
+        viewBox="0 0 30 30"
+        fill="none"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          d="M15 2C7.82 2 2 7.82 2 15c0 2.3.62 4.54 1.8 6.52L2 28l4.66-1.76A13 13 0 0 0 15 28c7.18 0 13-5.82 13-13S22.18 2 15 2zm0 23.5c-2.13 0-4.2-.59-5.99-1.71l-.43-.25-3.34 1.26.98-3.52-.28-.45A10.47 10.47 0 0 1 4.5 15c0-5.8 4.7-10.5 10.5-10.5S25.5 9.2 25.5 15 20.8 25.5 15 25.5zm5.77-7.88c-.32-.16-1.88-.93-2.17-1.03-.29-.11-.5-.16-.71.16-.21.32-.81 1.03-1 1.24-.18.21-.37.24-.69.08a8.7 8.7 0 0 1-2.56-1.58 9.6 9.6 0 0 1-1.77-2.2c-.18-.32 0-.5.14-.65l.46-.55c.14-.18.18-.32.27-.53.09-.21.05-.4-.02-.56-.08-.16-.71-1.71-.97-2.34-.25-.61-.52-.53-.71-.54H9.6c-.21 0-.56.08-.85.4s-1.12 1.1-1.12 2.67c0 1.58 1.15 3.1 1.31 3.32.16.21 2.27 3.46 5.5 4.85.77.33 1.37.53 1.83.68.77.24 1.47.21 2.02.13.62-.09 1.88-.77 2.15-1.51.27-.74.27-1.37.19-1.51-.08-.14-.29-.22-.6-.37z"
+          fill="white"
+        />
+      </svg>
+    </a>
+
+    <script>
+      document
+        .querySelector(".hamburger")
+        .addEventListener("click", function () {
+          const links = document.querySelector(".nav-links");
+          const isOpen = links.style.display === "flex";
+          if (isOpen) {
+            links.style.display = "";
+          } else {
+            links.style.display = "flex";
+            links.style.flexDirection = "column";
+            links.style.position = "absolute";
+            links.style.top = "64px";
+            links.style.left = "0";
+            links.style.right = "0";
+            links.style.background = "#fff";
+            links.style.padding = "1rem 1.5rem";
+            links.style.borderBottom = "0.5px solid rgba(0,0,0,0.1)";
+            links.style.zIndex = "99";
+          }
+        });
+
+      document.querySelectorAll(".nav-links a").forEach((link) => {
+        link.addEventListener("click", () => {
+          const links = document.querySelector(".nav-links");
+          links.style.display = "";
+        });
+      });
+    </script>
+  </body>
+</html>
